@@ -1,0 +1,1 @@
+Исходный код игры. Сайт в корне репозитория собирается из него скриптом `build/build.py`: js и lib вместе с папками data, models, tex лежат рядом с index.html (здесь он назван index.src.html), нужны node, esbuild и пакеты шрифтов @fontsource/sofia-sans-*.
